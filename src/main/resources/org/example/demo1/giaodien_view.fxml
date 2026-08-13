@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox prefHeight="700.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.demo1.GiaoDienController">
+    <children>
+        <!-- Header -->
+        <HBox alignment="CENTER" prefHeight="80.0" prefWidth="900.0" style="-fx-background-color: #2E86AB;">
+            <children>
+                <Label text="🎮 HƯỚNG DẪN CHƠI Ô ĂN QUAN" textFill="WHITE">
+                    <font>
+                        <Font name="System Bold" size="31.0" />
+                    </font>
+                </Label>
+            </children>
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+        </HBox>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0">
+         <children>
+                    <Button fx:id="prevButton" alignment="CENTER" onAction="#onPrevButtonClick" prefHeight="40.0" prefWidth="60.0" style="-fx-background-color: #6C757D; -fx-text-fill: white;" text="&lt;">
+                        <font>
+                            <Font name="System Bold" size="14.0" />
+                        </font>
+                    </Button>
+                  <!-- Image Viewer with Overlay Buttons -->
+                  <StackPane prefHeight="500.0" prefWidth="860.0" style="-fx-padding: 20;">
+                      <children>
+                          <ImageView fx:id="gameImage" fitHeight="500.0" fitWidth="860.0" preserveRatio="true" />
+                      </children>
+                  </StackPane>
+                    <Button fx:id="nextButton" onAction="#onNextButtonClick" prefHeight="40.0" prefWidth="60.0" style="-fx-background-color: #6C757D; -fx-text-fill: white;" text="&gt;">
+                        <font>
+                            <Font name="System Bold" size="14.0" />
+                        </font>
+                    </Button>
+         </children>
+      </HBox>
+
+                          <!-- Footer Buttons -->
+        <HBox alignment="CENTER" prefHeight="70.0" prefWidth="900.0" spacing="20.0" style="-fx-background-color: #F8F9FA;">
+            <children>
+                <Button fx:id="backButton" onAction="#onBackButtonClick" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #6C757D; -fx-text-fill: white;" text="🔙 QUAY LẠI">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+                <Button fx:id="startGameButton" onAction="#onStartGameClick" prefHeight="40.0" prefWidth="150.0" style="-fx-background-color: #28A745; -fx-text-fill: white;" text="🎮 BẮT ĐẦU CHƠI">
+                    <font>
+                        <Font name="System Bold" size="14.0" />
+                    </font>
+                </Button>
+            </children>
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+        </HBox>
+    </children>
+</VBox>
